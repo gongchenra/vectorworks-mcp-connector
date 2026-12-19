@@ -1,0 +1,52 @@
+{
+  "name": "ncs",
+  "description": "US National CAD Standard style names (discipline-major-minor-status). Missing classes are created.",
+  "create_missing_classes": true,
+  "phases": {
+    "EX": {
+      "prop": "C-PROP-LINE",
+      "wall": "A-WALL-EXST",
+      "detail": "A-EQPM-EXST",
+      "pattern": "A-PATT-EXST",
+      "col": "S-COLS",
+      "text": "A-ANNO-TEXT",
+      "door": "A-DOOR-EXST",
+      "swing": "A-DOOR-SWNG-EXST",
+      "ovhd": "A-FLOR-OVHD-EXST",
+      "glaz": "A-GLAZ-EXST",
+      "frame": "A-GLAZ-FRAM-EXST",
+      "walo": "A-WALL-PRHT-EXST",
+      "mlwk": "A-FLOR-CASE-EXST"
+    },
+    "CN": {
+      "prop": "C-PROP-LINE",
+      "wall": "A-WALL-NEWW",
+      "detail": "A-EQPM-NEWW",
+      "pattern": "A-PATT-NEWW",
+      "col": "S-COLS",
+      "text": "A-ANNO-TEXT",
+      "door": "A-DOOR-NEWW",
+      "swing": "A-DOOR-SWNG-NEWW",
+      "ovhd": "A-FLOR-OVHD-NEWW",
+      "glaz": "A-GLAZ-NEWW",
+      "frame": "A-GLAZ-FRAM-NEWW",
+      "walo": "A-WALL-PRHT-NEWW",
+      "mlwk": "A-FLOR-CASE-NEWW"
+    },
+    "DE": {
+      "prop": "C-PROP-LINE",
+      "wall": "A-WALL-DEMO",
+      "detail": "A-EQPM-DEMO",
+      "pattern": "A-PATT-DEMO",
+      "col": "S-COLS",
+      "text": "A-ANNO-TEXT",
+      "door": "A-DOOR-DEMO",
+      "swing": "A-DOOR-SWNG-DEMO",
+      "ovhd": "A-FLOR-OVHD-DEMO",
+      "glaz": "A-GLAZ-DEMO",
+      "frame": "A-GLAZ-FRAM-DEMO",
+      "walo": "A-WALL-PRHT-DEMO",
+      "mlwk": "A-FLOR-CASE-DEMO"
+    }
+  }
+}

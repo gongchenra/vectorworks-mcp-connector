@@ -1,0 +1,13 @@
+# Private - never publish
+private/
+snapshots/
+logs/
+zoom_calibration.json
+_backup*/
+vw_listener_old.py
+
+# Python / macOS
+__pycache__/
+*.pyc
+.DS_Store
+cache/
